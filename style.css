@@ -1,0 +1,183 @@
+
+.main{
+    background-color: white;
+    border-top: 8px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.navbar{
+    height: 11vh;
+    background-color:white ;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.box{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;    
+}
+.logo{
+    font-size: 30px;
+    letter-spacing: 6px;   
+}
+.input{
+    width: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.second-navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: white;
+    gap: 40px;
+    height: 7vh;  
+}
+.hero-section{
+    height: 50vh;
+    background-image: url(https://www.chanel.com/puls-img/c_limit,w_1600/q_auto:good,dpr_auto,f_auto/1746168757489-hpcorpodesk4k5760x2520v2jpg_2520x5760.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    letter-spacing: 3px;
+}
+.text{
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 6px;
+    
+}
+.btn{
+    color: black;
+    font-size: 10px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid white;
+    padding: 20px 35px;
+   
+}
+.hero2{
+    height: 50vh;
+    background-image: url(https://www.chanel.com/puls-img/c_limit,w_1600/q_auto:good,dpr_auto,f_auto/1751994564583-homepagecorpoonedesktop39jpg_1620x2880.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 150px;
+    
+} 
+.text2{
+    color: white;
+    text-align: center;
+    font-size: 15px;   
+    letter-spacing: 3px;  
+}   
+.btn2{
+    color: black;
+    font-size: 10px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid white;
+    padding: 20px 35px;
+} 
+.hero3{
+    height: 50vh;
+    background-image: url(https://www.chanel.com/puls-img/c_limit,w_1600/q_auto:good,dpr_auto,f_auto/1741013129693-hpcorpodesk4k5760x25201jpg_2520x5760.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    letter-spacing: 3px;
+}
+.text3{
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 3px;  
+    text-shadow: 2px 2px 6px black;
+}  
+.btn3{
+    color: black;
+    font-size: 10px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid white;
+    padding: 20px 35px;
+   
+}      
+.hero4{
+    height: 50vh;
+    background-image: url(https://www.chanel.com/puls-img/c_limit,w_1600/q_auto:good,dpr_auto,f_auto/1742562117322-homepagecorpoonedesktopjpg_3240x5760.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    letter-spacing: 3px;
+}    
+.text4{
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 6px black;  
+}  
+.btn4{
+    color: black;
+    font-size: 10px;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid white;
+    padding: 20px 35px;
+}      
+.contact-section{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px 90px;
+    font-size: 15px;    
+}
+.email{
+    border: none;
+    width: 70%;
+    border-bottom: 1px solid black;
+    font-size: 15px;
+    outline: none;
+}
+.submit{
+    border: none;
+    background: none;
+    color: gray;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.type{
+    border: none;
+    width: 50%;
+    border-bottom: 1px solid black;
+    font-size: 15px;
+    outline: none;
+    letter-spacing: 1px;
+}
+
+.p,.p1,.p2,.p3{
+    color: gray;
+}
+
+
+
